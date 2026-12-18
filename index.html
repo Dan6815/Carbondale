@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Green Pack Ghana</title>
+<meta name="claude:search" content="A website for Green Pack Ghana Ltd, a start-up that makes food-safe paper bags for small food vendors. It opens on an illustrated forest scene with kraft paper bags on a mossy stone and butterflies, then covers why vendors should switch from plastic, the products, a bag estimate calculator, the launch plan, common questions and the team. Other names: eco packaging landing page, paper bag company site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f4efe3,#0f1d14);--alt:light-dark(#e8dcc3,#15281b);--card:light-dark(#fffaf0,#1a3021);
+--ink:light-dark(#17261b,#ecebdf);--soft:light-dark(#4a5a4d,#b6bfae);--line:light-dark(#d9ccb2,#2a4331);
+--forest:#0e2616;--kraft:#c8995c;--kraftl:#ead4ae;--sun:#f7e7a6;--accent:#e5761c;--leaf:light-dark(#2f6b3a,#8cc48f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;line-height:1.08;margin:0 0 .4em}
+h2{font-size:clamp(30px,4vw,48px);font-weight:600}
+h3{font-size:21px;font-weight:600}
+p{margin:0 0 1em;max-width:68ch}
+a{color:inherit}
+img,svg{max-width:100%}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin-inline:auto}
+.lede{font-size:19px;color:var(--soft)}
+.src{font-size:14px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--accent);color:#1b1206;font:600 16px Poppins,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* nav */
+nav{text-shadow:0 1px 10px rgba(0,0,0,.6);position:absolute;inset:0 0 auto;z-index:5;display:flex;align-items:center;gap:24px;padding:18px max(5vw,16px);color:#fff}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo b{font:700 20px/1.05 Poppins,sans-serif;display:block}
+.logo small{font:500 13px Poppins,sans-serif;opacity:.85}
+nav .links{margin-left:auto;display:flex;gap:22px;font:500 15px Poppins,sans-serif}
+nav .links a{text-decoration:none;opacity:.9}
+nav .links a:hover{opacity:1;text-decoration:underline}
+@media(max-width:820px){nav .links{display:none}}
+
+/* hero */
+.hero{position:relative;height:clamp(640px,100svh,980px);background:var(--forest);color:#fff;overflow:hidden;color-scheme:dark}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.copy{position:absolute;left:0;right:0;bottom:clamp(28px,6vh,64px);text-align:center;padding-inline:16px;z-index:3;text-shadow:0 2px 18px rgba(0,0,0,.55)}
+.copy h1{font-size:clamp(34px,5vw,58px);font-weight:600;margin-bottom:.3em}
+.copy p{margin:0 auto 22px;font-size:clamp(17px,1.6vw,20px);max-width:44ch;opacity:.95}
+.copy .row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;text-shadow:none}
+@media(max-width:520px){.copy h1{font-size:30px}.copy p{font-size:16px;margin-bottom:16px}.copy .row{gap:10px}.copy .btn{min-height:44px;padding:0 16px;font-size:15px}}
+.bfly{transform-box:fill-box;transform-origin:center}
+.wing{transform-box:fill-box;transform-origin:right center;animation:flap .32s ease-in-out infinite alternate}
+.wing.r{transform-origin:left center}
+.f1{animation:drift1 14s ease-in-out infinite alternate}
+.f2{animation:drift2 11s ease-in-out infinite alternate}
+.f3{animation:drift3 17s ease-in-out infinite alternate}
+@keyframes flap{to{transform:scaleX(.25)}}
+@keyframes drift1{to{transform:translate(60px,-40px) rotate(8deg)}}
+@keyframes drift2{to{transform:translate(-50px,30px) rotate(-10deg)}}
+@keyframes drift3{to{transform:translate(40px,50px) rotate(6deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+
+/* why */
+.why{background:var(--forest);color:#eef0e2;color-scheme:dark}
+.why .lede{color:#c9d3bf}
+.ban{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,64px);align-items:center;margin-bottom:56px}
+.date{background:var(--kraft);color:#2a1a08;border-radius:24px;padding:clamp(24px,3vw,40px)}
+.date b{display:block;font:700 clamp(44px,6vw,76px)/1 Poppins,sans-serif}
+.date span{font:600 18px Poppins,sans-serif}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:rgba(255,255,255,.12);border-radius:20px;overflow:hidden}
+.figs div{background:#132f1c;padding:24px}
+.figs b{display:block;font:600 clamp(30px,3.4vw,44px)/1.05 Poppins,sans-serif;color:var(--sun);margin-bottom:8px}
+.figs b.o{color:#ffa65a}
+.figs p{margin:0;font-size:16px;color:#d5dccb}
+.why .src{color:#a9b5a2;margin-top:18px}
+@media(max-width:860px){.ban{grid-template-columns:1fr}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* products */
+.prods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:36px}
+.prod{background:var(--card);border-radius:20px;padding:24px;border:1px solid var(--line)}
+.prod svg{display:block;width:100%;height:150px;margin-bottom:12px}
+.prod p{font-size:16px;color:var(--soft);margin:0}
+.prod.next{border-style:dashed;background:transparent}
+.tag{display:inline-block;font:600 13px Poppins,sans-serif;background:var(--alt);color:var(--ink);border-radius:999px;padding:3px 12px;margin-bottom:10px}
+@media(max-width:1000px){.prods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.prods{grid-template-columns:1fr}}
+
+/* serve */
+.serve{background:var(--alt)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.who{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 28px;padding:0;list-style:none}
+.who li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 18px;font:500 16px Poppins,sans-serif}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
+.steps svg{width:44px;height:44px}
+.steps b{font-family:Poppins,sans-serif;font-weight:600}
+.calc{background:var(--card);border-radius:24px;padding:clamp(22px,3vw,36px);border:1px solid var(--line)}
+.calc label{display:block;font:600 15px Poppins,sans-serif;margin:16px 0 6px}
+.calc input{width:100%;font:16px "Nunito Sans",sans-serif;padding:12px 14px;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.out{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.out div{background:var(--alt);border-radius:16px;padding:16px}
+.out b{display:block;font:700 clamp(28px,3vw,38px)/1.1 Poppins,sans-serif;color:var(--leaf)}
+.out span{font-size:15px;color:var(--soft)}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+
+/* goals + plan */
+.goals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:36px 0 64px}
+.goal b{display:block;font:600 clamp(40px,5vw,64px)/1 Poppins,sans-serif;color:var(--accent)}
+.goal p{color:var(--soft);font-size:16px;margin-top:8px}
+@media(max-width:860px){.goals{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tl{display:grid;gap:10px}
+.months,.ph{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr);gap:16px;align-items:center}
+.months .scale{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));font-size:13px;color:var(--soft);text-align:center}
+.ph .t{font-size:16px}
+.ph .t b{font-family:Poppins,sans-serif;font-weight:600;display:block;font-size:14px;color:var(--soft)}
+.track{position:relative;height:30px;background:var(--alt);border-radius:999px}
+.bar{position:absolute;top:0;bottom:0;border-radius:999px;background:var(--leaf);color:light-dark(#fff,#0f1d14);font:600 13px/30px Poppins,sans-serif;padding-inline:10px;white-space:nowrap;overflow:hidden}
+.bar.k{background:var(--kraft);color:#2a1a08}
+@media(max-width:640px){.months,.ph{grid-template-columns:1fr;gap:6px}.months .label{display:none}}
+.vm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:56px}
+.vm div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
+.vm p{font-size:19px;margin:0}
+@media(max-width:700px){.vm{grid-template-columns:1fr}}
+
+/* faq */
+.faq{background:var(--alt)}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:12px}
+summary{cursor:pointer;padding:18px 22px;font:600 18px Poppins,sans-serif;min-height:44px}
+details p{padding:0 22px 6px;color:var(--soft)}
+
+/* team + footer */
+.team{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px;padding:0;list-style:none}
+.team li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 20px;font:500 17px Poppins,sans-serif}
+footer{background:var(--forest);color:#d5dccb;color-scheme:dark}
+footer .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px}
+footer h3{color:#fff}
+footer ul{margin:0;padding-left:18px;font-size:15px;color:#b8c3b0}
+footer .src{color:#a9b5a2}
+@media(max-width:760px){footer .in{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+<nav aria-label="Main">
+  <a class="logo" href="#top" aria-label="Green Pack Ghana home">
+    <svg width="46" height="46" viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="22" fill="#c8995c"/><path d="M14 18h18l-1.5 17h-15z" fill="#f3e2c2"/><path d="M18 18c0-6 10-6 10 0" fill="none" stroke="#f3e2c2" stroke-width="2.4"/><path d="M23 33c-5-4-4-10 3-12-1 5 1 8-3 12z" fill="#2f6b3a"/></svg>
+    <span><b>Green Pack</b><small>Ghana Ltd</small></span>
+  </a>
+  <div class="links"><a href="#why">Why paper</a><a href="#products">Products</a><a href="#vendors">For vendors</a><a href="#plan">Plan</a><a href="#faq">Questions</a></div>
+</nav>
+
+<svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Kraft paper bags printed with Green Pack standing on a mossy stone in a sunlit forest, with orange butterflies">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#557f45"/><stop offset=".55" stop-color="#1f4527"/><stop offset="1" stop-color="#0b2111"/></linearGradient>
+  <radialGradient id="sun" cx="170" cy="70" r="720" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff8cf"/><stop offset=".18" stop-color="#e9f0a4" stop-opacity=".85"/><stop offset=".55" stop-color="#8fb35c" stop-opacity=".25"/><stop offset="1" stop-color="#8fb35c" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ray" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffbe0" stop-opacity=".35"/><stop offset="1" stop-color="#fffbe0" stop-opacity="0"/></linearGradient>
+  <linearGradient id="kf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9ab6c"/><stop offset="1" stop-color="#c08f53"/></linearGradient>
+  <linearGradient id="ks" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a87a43"/><stop offset="1" stop-color="#8c6434"/></linearGradient>
+  <linearGradient id="stoneTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a7a595"/><stop offset="1" stop-color="#6f6f62"/></linearGradient>
+  <linearGradient id="stoneSide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5c5d52"/><stop offset="1" stop-color="#2c3029"/></linearGradient>
+  <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#06140a" stop-opacity="0"/><stop offset="1" stop-color="#06140a" stop-opacity=".85"/></linearGradient>
+</defs>
+<rect width="1440" height="900" fill="url(#sky)"/>
+<rect width="1440" height="900" fill="url(#sun)"/>
+<g id="far"></g>
+<g>
+  <path d="M120 0 L420 0 L980 900 L760 900Z" fill="url(#ray)" opacity=".55"/>
+  <path d="M0 40 L160 0 L560 900 L330 900Z" fill="url(#ray)" opacity=".4"/>
+  <path d="M260 0 L330 0 L1240 900 L1130 900Z" fill="url(#ray)" opacity=".3"/>
+</g>
+<g id="mid"></g>
+<g id="vines"></g>
+
+<g transform="translate(108 -40) scale(.85)">
+<!-- stone -->
+<ellipse cx="720" cy="792" rx="520" ry="60" fill="#061208" opacity=".55"/>
+<path d="M250 700 Q250 780 330 790 L1110 790 Q1190 780 1190 700Z" fill="url(#stoneSide)"/>
+<ellipse cx="720" cy="700" rx="470" ry="74" fill="url(#stoneTop)"/>
+<path d="M300 690 Q520 640 900 646 Q1080 652 1150 688" fill="none" stroke="#c3c1b0" stroke-width="3" opacity=".5"/>
+<path d="M430 735 l40 -14 l30 10 M950 742 l-30 -18 l-36 6 M640 760 l26 -12" fill="none" stroke="#4a4b42" stroke-width="3" stroke-linecap="round"/>
+<path d="M260 712 Q300 690 360 700 Q330 716 300 730Z M1130 706 Q1160 690 1186 704 Q1170 724 1140 730Z" fill="#4c7a33" opacity=".85"/>
+
+<!-- shadows -->
+<path d="M590 694 L880 682 L1010 704 L700 722Z" fill="#2a2c25" opacity=".45"/>
+<ellipse cx="480" cy="706" rx="80" ry="12" fill="#2a2c25" opacity=".45"/>
+<ellipse cx="955" cy="706" rx="56" ry="10" fill="#2a2c25" opacity=".45"/>
+
+<!-- small bag, left -->
+<g>
+  <path d="M410 596 L522 596 L526 708 L406 708Z" fill="url(#kf)"/>
+  <path d="M522 596 L548 590 L551 700 L526 708Z" fill="url(#ks)"/>
+  <path d="M410 596 L436 590 L548 590 L522 596Z" fill="#7c5a30"/>
+  <path d="M440 598 C436 548 500 548 494 598" fill="none" stroke="#b78b54" stroke-width="7" stroke-linecap="round"/>
+  <path d="M440 598 C436 548 500 548 494 598" fill="none" stroke="#e3c08d" stroke-width="2.5" stroke-dasharray="4 5"/>
+  <path d="M406 708 L526 708" stroke="#8c6434" stroke-width="2"/>
+  <circle cx="466" cy="652" r="18" fill="none" stroke="#5a3d1c" stroke-width="2.5" opacity=".7"/>
+  <path d="M466 664c-8-6-7-16 5-19-2 8 1 12-5 19z" fill="#2f6b3a" opacity=".85"/>
+</g>
+
+<!-- main bag -->
+<g>
+  <path d="M600 430 L648 416 L870 416 L822 430Z" fill="#6e4f29"/>
+  <path d="M690 418 C686 330 812 330 808 418" fill="none" stroke="#9a7140" stroke-width="10" stroke-linecap="round"/>
+  <path d="M822 430 L870 416 L876 676 L828 696Z" fill="url(#ks)"/>
+  <path d="M846 423 L852 686" stroke="#7a552b" stroke-width="2" opacity=".7"/>
+  <path d="M600 430 L822 430 L828 696 L594 696Z" fill="url(#kf)"/>
+  <path d="M600 430 L822 430 L823 452 L599 452Z" fill="#b98a51"/>
+  <path d="M598 640 L826 640" stroke="#b48650" stroke-width="2" opacity=".6"/>
+  <path d="M608 470 Q640 520 616 600 M790 500 Q812 560 800 640" fill="none" stroke="#e8c58f" stroke-width="3" opacity=".35"/>
+  <path d="M656 432 C650 326 772 326 766 432" fill="none" stroke="#b78b54" stroke-width="11" stroke-linecap="round"/>
+  <path d="M656 432 C650 326 772 326 766 432" fill="none" stroke="#e8c995" stroke-width="3.5" stroke-dasharray="6 7"/>
+  <circle cx="656" cy="438" r="5" fill="#6e4f29"/><circle cx="766" cy="438" r="5" fill="#6e4f29"/>
+  <text x="711" y="565" text-anchor="middle" font-family="Poppins,sans-serif" font-weight="600" font-size="34" fill="#5d3f1d" opacity=".85">Green Pack</text>
+  <text x="711" y="598" text-anchor="middle" font-family="Poppins,sans-serif" font-weight="500" font-size="18" fill="#5d3f1d" opacity=".75">Ghana</text>
+  <path d="M711 528c-12-9-11-24 7-28-3 12 2 18-7 28z" fill="#2f6b3a" opacity=".85"/>
+</g>
+
+<!-- flat-bottom bag, right -->
+<g>
+  <path d="M920 560 L990 560 L994 708 L916 708Z" fill="url(#kf)"/>
+  <path d="M920 560 l8.75 -10 l8.75 10 l8.75 -10 l8.75 10 l8.75 -10 l8.75 10 l8.75 -10 l8.75 10Z" fill="url(#kf)"/>
+  <path d="M990 560 L1008 556 L1010 700 L994 708Z" fill="url(#ks)"/>
+  <path d="M955 600 L955 690" stroke="#b48650" stroke-width="2" opacity=".5"/>
+  <circle cx="955" cy="640" r="15" fill="none" stroke="#5a3d1c" stroke-width="2.2" opacity=".7"/>
+  <path d="M955 650c-7-5-6-13 4-16-2 7 1 10-4 16z" fill="#2f6b3a" opacity=".85"/>
+</g>
+
+</g>
+<g id="front"></g>
+<rect width="1440" height="900" fill="url(#scrim)"/>
+
+<!-- butterflies -->
+<g class="f1"><g transform="translate(560 360) rotate(-18)"><g class="bfly">
+  <path class="wing" d="M0 0 C-30 -34 -52 -8 -40 12 C-50 24 -24 40 0 6Z" fill="#f08a24" stroke="#2b1405" stroke-width="2.5"/>
+  <path class="wing r" d="M0 0 C30 -34 52 -8 40 12 C50 24 24 40 0 6Z" fill="#f59a3a" stroke="#2b1405" stroke-width="2.5"/>
+  <path d="M0 -10 L0 22" stroke="#2b1405" stroke-width="4" stroke-linecap="round"/>
+</g></g></g>
+<g class="f2"><g transform="translate(1000 470) rotate(14) scale(.7)"><g class="bfly">
+  <path class="wing" d="M0 0 C-30 -34 -52 -8 -40 12 C-50 24 -24 40 0 6Z" fill="#f08a24" stroke="#2b1405" stroke-width="2.5"/>
+  <path class="wing r" d="M0 0 C30 -34 52 -8 40 12 C50 24 24 40 0 6Z" fill="#f59a3a" stroke="#2b1405" stroke-width="2.5"/>
+  <path d="M0 -10 L0 22" stroke="#2b1405" stroke-width="4" stroke-linecap="round"/>
+</g></g></g>
+<g class="f3"><g transform="translate(330 300) rotate(-6) scale(.5)"><g class="bfly">
+  <path class="wing" d="M0 0 C-30 -34 -52 -8 -40 12 C-50 24 -24 40 0 6Z" fill="#f08a24" stroke="#2b1405" stroke-width="2.5"/>
+  <path class="wing r" d="M0 0 C30 -34 52 -8 40 12 C50 24 24 40 0 6Z" fill="#f59a3a" stroke="#2b1405" stroke-width="2.5"/>
+  <path d="M0 -10 L0 22" stroke="#2b1405" stroke-width="4" stroke-linecap="round"/>
+</g></g></g>
+</svg>
+
+<div class="copy">
+  <h1>Paper bags for Ghana's food vendors</h1>
+  <p>Food-safe, biodegradable and printed with your brand, from Green Pack Ghana Ltd.</p>
+  <div class="row"><a class="btn" href="#vendors">Work out your bags</a><a class="btn ghost" href="#why">Why switch now</a></div>
+</div>
+</header>
+
+<main>
+<section class="band why" id="why">
+<div class="in">
+  <div class="ban">
+    <div class="date"><span>Styrofoam takeaway packs are banned from</span><b>1 Jan 2027</b><span>The EPA calls this the first phase of a wider plan.</span></div>
+    <div>
+      <h2>Plastic is a problem, and vendors have no easy alternative</h2>
+      <p class="lede">Vendors rely on cheap polythene "rubber" bags and styrofoam packs. Customers say they prefer greener packaging, but the gap is price. Green Pack is built to close it, with small bundles vendors can afford.</p>
+    </div>
+  </div>
+  <div class="figs">
+    <div><b>9%</b><p>of Ghana's plastic waste is recycled, and about half is never collected.</p></div>
+    <div><b>0.84–1.3M t</b><p>of plastic waste a year, depending on whether EPA, UNDP or ministry estimates are used.</p></div>
+    <div><b>50%</b><p>cut in single-use plastic targeted by 2030 under a voluntary pact of retailers and banks.</p></div>
+    <div><b class="o">₵0.05</b><p>is what one polythene "rubber" bag costs a vendor. Paper will cost more.</p></div>
+  </div>
+  <p class="src">Sources: GhanaWeb (Jun 2025), UNDP, WEF, EPA via MyJoyOnline (Jun 2025), ModernGhana, Food Packaging Forum (2026).</p>
+</div>
+</section>
+
+<section class="band" id="products">
+<div class="in">
+  <h2>What we make</h2>
+  <p class="lede">Paper bags made for hot, oily street food, sold in sizes and bundles that suit a single stall or a busy take-away.</p>
+  <div class="prods">
+    <div class="prod">
+      <svg viewBox="0 0 200 150" aria-hidden="true"><path d="M60 50h70l3 92H57z" fill="#d2a265"/><path d="M130 50l18-6 2 90-17 8z" fill="#a87a43"/><path d="M60 50l18-6h70l-18 6z" fill="#7c5a30"/><path d="M78 52c-3-38 40-38 36 0" fill="none" stroke="#b78b54" stroke-width="6" stroke-linecap="round"/></svg>
+      <h3>Food-safe paper bags</h3><p>Biodegradable carry bags for koko, waakye, rice and take-away orders.</p>
+    </div>
+    <div class="prod">
+      <svg viewBox="0 0 200 150" aria-hidden="true"><path d="M70 30h60v112H70z" fill="#d2a265"/><path d="M70 30l7.5-8 7.5 8 7.5-8 7.5 8 7.5-8 7.5 8 7.5-8 7.5 8z" fill="#d2a265"/><path d="M76 40h48v96H76z" fill="#efe2c8"/><path d="M76 40h48v96H76z" fill="none" stroke="#a87a43" stroke-width="2" stroke-dasharray="5 5"/><circle cx="100" cy="88" r="14" fill="#e5761c" opacity=".35"/></svg>
+      <h3>Grease-resistant option</h3><p>A lining that holds up to stew, oil and hot rice, where plain paper would weaken.</p>
+    </div>
+    <div class="prod">
+      <svg viewBox="0 0 200 150" aria-hidden="true"><path d="M60 50h70l3 92H57z" fill="#d2a265"/><path d="M130 50l18-6 2 90-17 8z" fill="#a87a43"/><path d="M78 52c-3-38 40-38 36 0" fill="none" stroke="#b78b54" stroke-width="6" stroke-linecap="round"/><rect x="72" y="74" width="48" height="48" rx="24" fill="#2f6b3a"/><path d="M84 98h24M96 86v24" stroke="#f4efe3" stroke-width="5" stroke-linecap="round"/></svg>
+      <h3>Your brand, printed</h3><p>Custom branding that makes a stall easy to remember and helps attract customers.</p>
+    </div>
+    <div class="prod">
+      <svg viewBox="0 0 200 150" aria-hidden="true"><g fill="#d2a265" stroke="#a87a43" stroke-width="2"><rect x="40" y="110" width="120" height="16" rx="3"/><rect x="46" y="92" width="120" height="16" rx="3"/><rect x="36" y="74" width="120" height="16" rx="3"/><rect x="44" y="56" width="120" height="16" rx="3"/></g><path d="M150 40l20 0-10-14z" fill="#e5761c"/></svg>
+      <h3>Bulk and contract supply</h3><p>Discounts for regular buyers and long-term supply contracts, delivered to your market.</p>
+    </div>
+  </div>
+  <div class="prods" style="grid-template-columns:minmax(0,1fr);margin-top:20px">
+    <div class="prod next"><span class="tag">Proposed for year two</span><h3>Paper bowls and boxes</h3><p>The styrofoam ban hits food containers first, so we plan to add paper bowls and boxes once the bags are established. Not yet confirmed.</p></div>
+  </div>
+</div>
+</section>
+
+<section class="band serve" id="vendors">
+<div class="in two">
+  <div>
+    <h2>Made for the vendors who still use plastic</h2>
+    <p class="lede">We start with the busiest street-food sellers, then restaurants and take-away shops.</p>
+    <ul class="who"><li>Koko sellers</li><li>Waakye sellers</li><li>Rice sellers</li><li>Street-food stalls</li><li>Restaurants</li><li>Take-away shops</li></ul>
+    <ol class="steps">
+      <li><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#c8995c"/><path d="M14 17h16l-1.5 14h-13z" fill="#f4efe3"/></svg><div><b>Small bundles you can afford.</b> Buy what a stall needs for the week, not a warehouse load.</div></li>
+      <li><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#2f6b3a"/><path d="M11 26h14v-8h5l4 5v3h-3M14 29a2.5 2.5 0 1 0 0.1 0M29 29a2.5 2.5 0 1 0 0.1 0" fill="none" stroke="#f4efe3" stroke-width="2.4" stroke-linejoin="round"/></svg><div><b>Delivered to your market.</b> We bring stock to the markets where vendors already buy.</div></li>
+      <li><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#e5761c"/><path d="M14 15h16v11H20l-5 4v-4h-1z" fill="#f4efe3"/></svg><div><b>Order the way you talk.</b> Direct sales, vendor associations, and WhatsApp, Instagram and TikTok.</div></li>
+    </ol>
+  </div>
+  <form class="calc" id="calc" aria-labelledby="calc-h">
+    <h3 id="calc-h">How many bags would your stall use?</h3>
+    <p class="src" style="margin:0">One koko vendor in a UNDP study served over 200 customers a day.</p>
+    <label for="cust">Customers a day</label>
+    <input id="cust" name="cust" type="number" inputmode="numeric" min="0" max="5000" value="150">
+    <label for="days">Days open a month</label>
+    <input id="days" name="days" type="number" inputmode="numeric" min="0" max="31" value="26">
+    <label for="per">Bags per customer</label>
+    <input id="per" name="per" type="number" inputmode="decimal" min="0" max="10" step="0.5" value="1">
+    <div class="out" aria-live="polite">
+      <div><b id="m">3,900</b><span>paper bags a month</span></div>
+      <div><b id="y">46,800</b><span>plastic bags kept out of the bin each year</span></div>
+    </div>
+  </form>
+</div>
+</section>
+
+<section class="band" id="plan">
+<div class="in">
+  <h2>Our first year</h2>
+  <p class="lede">Registration and vendor testing come first, so the bags are tried on hot food, oily food and price before they are sold.</p>
+  <div class="goals">
+    <div class="goal"><b>200</b><p>vendors supplied in the first 6 months</p></div>
+    <div class="goal"><b>3</b><p>major markets reached within a year</p></div>
+    <div class="goal"><b>50%</b><p>cut in our clients' plastic bag use, measured in bags sold per vendor</p></div>
+    <div class="goal"><b>Year 1</b><p>launch of custom-branded bags</p></div>
+  </div>
+  <div class="tl" id="tl">
+    <div class="months"><span class="label src">Phase</span><div class="scale" id="scale"></div></div>
+  </div>
+  <div class="vm">
+    <div><h3>Vision</h3><p>To be a leading supplier of eco-friendly packaging for food vendors in Ghana.</p></div>
+    <div><h3>Mission</h3><p>To provide durable, affordable paper bags that reduce pollution while supporting small food vendors.</p></div>
+  </div>
+</div>
+</section>
+
+<section class="band faq" id="faq">
+<div class="in">
+  <h2>Straight answers</h2>
+  <details open><summary>How much will a bag cost?</summary><p>A rubber bag costs a vendor about ₵0.05, and paper will cost more. We will set our price once we have quotes from paper suppliers, and we'll keep it within reach with small bundles, bulk discounts and contract pricing.</p></details>
+  <details><summary>Will it hold hot or oily food?</summary><p>Plain paper can weaken when wet, so hot rice and stew need a lined bag. That is why we offer a grease-resistant option, and why we are testing bags with 10 vendors on hot food, oily food and price before we start selling.</p></details>
+  <details><summary>Is paper really the greener choice?</summary><p>Paper is biodegradable, but one comparison finds it uses about 17 times more water per bag than plastic. We will use recycled paper where we can.</p></details>
+  <details><summary>Are polythene bags banned?</summary><p>Not yet. The ban from 1 January 2027 covers styrofoam takeaway packaging. The EPA describes it as the first phase of a wider plan on single-use plastics.</p></details>
+  <details><summary>Is Green Pack registered?</summary><p>Registering the company, getting a Tax Identification Number, registering with SSNIT and getting our permits all happen before our first sale.</p></details>
+</div>
+</section>
+
+<section class="band" id="team">
+<div class="in">
+  <h2>The founding team</h2>
+  <p class="lede">Green Pack Ghana Ltd began as a business plan by Group 5, Business Models and Planning.</p>
+  <ul class="team"><li>Alice Bobie Ansah</li><li>Doris Owusu-Ansah Arthur</li><li>Boakye Felix</li><li>Queenstar Sika Yeboah</li><li>Elijah Nkrumah</li></ul>
+</div>
+</section>
+</main>
+
+<footer class="band">
+<div class="in">
+  <div>
+    <a class="logo" href="#top"><svg width="46" height="46" viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="22" fill="#c8995c"/><path d="M14 18h18l-1.5 17h-15z" fill="#f3e2c2"/><path d="M18 18c0-6 10-6 10 0" fill="none" stroke="#f3e2c2" stroke-width="2.4"/><path d="M23 33c-5-4-4-10 3-12-1 5 1 8-3 12z" fill="#2f6b3a"/></svg><span><b style="color:#fff">Green Pack</b><small>Ghana Ltd</small></span></a>
+    <p style="margin-top:16px">Eco-friendly paper bags for small food vendors.</p>
+    <p class="src">Contact details will be added before launch.</p>
+  </div>
+  <div>
+    <h3>Sources</h3>
+    <ul>
+      <li>EPA Ghana styrofoam ban, via Food Packaging Forum and Packaging Insights (2026)</li>
+      <li>GNA, "Paper bags, leaves, tote bags" (Jun 2026)</li>
+      <li>UNDP Ghana, packaging experiment (Nov 2023)</li>
+      <li>GhanaWeb and MyJoyOnline on plastic policy and waste (2025 to 2026)</li>
+      <li>WEF and UNDP, Ghana plastic waste data</li>
+      <li>Gamut Packaging and Entrepreneur, paper vs plastic</li>
+    </ul>
+    <p class="src" style="margin-top:12px">Figures checked on 23 November 2026.</p>
+  </div>
+</div>
+</footer>
+
+<script>
+{
+const NS='http://www.w3.org/2000/svg';
+let seed=11;const R=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const leaf=(x,y,s,a,c,o=1)=>`<path transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${a.toFixed(1)}) scale(${s.toFixed(2)})" d="M0 0C12-10 34-10 46 0C34 10 12 10 0 0Z" fill="${c}" opacity="${o}"/>`;
+const fern=(x,y,len,a,c)=>{let g=`<g transform="translate(${x} ${y}) rotate(${a})"><path d="M0 0Q${len*.3} ${-len*.15} ${len} ${-len*.05}" fill="none" stroke="${c}" stroke-width="3"/>`;
+  for(let i=1;i<14;i++){const t=i/14,px=len*t,py=-len*.15*Math.sin(t*Math.PI)*.8,s=(1-t)*.9+.25;g+=leaf(px,py,s,-60,c)+leaf(px,py,s,60+180*0,c);}
+  return g+'</g>';};
+const bush=(cx,cy,n,spread,cols,size)=>{let o='';for(let i=0;i<n;i++){const a=R()*Math.PI*2,r=R()*spread;o+=leaf(cx+Math.cos(a)*r,cy+Math.sin(a)*r*.6,size*(.6+R()*.8),R()*360,cols[i%cols.length]);}return o;};
+const set=(id,h)=>{const g=document.getElementById(id);if(g)g.innerHTML=h;};
+// far canopy
+let far='';for(let i=0;i<26;i++){const x=R()*1440,y=180+R()*320,r=60+R()*120;far+=`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${r.toFixed(0)}" fill="${x<500?'#7c9f55':'#3f6a3c'}" opacity="${(.25+R()*.25).toFixed(2)}"/>`;}
+set('far',far);
+// mid foliage at the sides
+let mid=bush(120,520,120,260,['#2f5f30','#3b7037','#254f28'],1.6)+bush(1330,500,120,280,['#2a5a2e','#356a34','#1f4724'],1.6)+bush(1180,330,50,160,['#3a6c35','#2d5c2e'],1.2)+bush(260,330,40,140,['#4d7f3c','#3a6c35'],1.1);
+mid+=fern(200,690,300,-30,'#2c5e2c')+fern(1260,690,300,-150,'#2a5a2b')+fern(80,640,260,-60,'#356a33')+fern(1380,640,260,-120,'#2f612f');
+set('mid',mid);
+// hanging vines
+let v='';[[70,520],[150,420],[300,240],[1050,300],[1180,560],[1290,460],[1370,640],[980,180]].forEach(([x,len])=>{
+  const sw=(R()-.5)*40;v+=`<path d="M${x} -10 Q${x+sw} ${len/2} ${x+sw*.4} ${len}" fill="none" stroke="#3d5f2d" stroke-width="2.5" opacity=".9"/>`;
+  for(let y=30;y<len;y+=26+R()*20){const t=y/len,px=x+sw*(2*t*(1-t))+sw*.4*t*t;v+=leaf(px,y,.35+R()*.25,(R()<.5?30:150)+R()*30,R()<.5?'#5e8c3e':'#47753a');}
+});
+set('vines',v);
+// front foliage
+let fr=bush(60,860,110,240,['#0f2d17','#163a1d','#0c2412'],2)+bush(1390,860,110,240,['#0f2d17','#163a1d','#0c2412'],2)+bush(720,940,140,520,['#0e2a15','#143619','#0a2010'],1.8);
+fr+=fern(380,900,360,-40,'#143a1b')+fern(1060,900,360,-140,'#143a1b')+fern(560,920,260,-70,'#10301a')+fern(880,920,260,-110,'#10301a');
+set('front',fr);
+
+// calculator
+const $=id=>document.getElementById(id);
+const num=id=>Math.max(0,parseFloat($(id).value)||0);
+const fmt=n=>Math.round(n).toLocaleString('en-GB');
+const calc=()=>{const m=num('cust')*num('days')*num('per');$('m').textContent=fmt(m);$('y').textContent=fmt(m*12);};
+$('calc').addEventListener('input',calc);
+$('calc').addEventListener('submit',e=>e.preventDefault());
+calc();
+
+// timeline
+const phases=[
+  ['Phase 1','Register the company, TIN, SSNIT and permits',0,2,0],
+  ['Phase 2','Raise starting capital, get paper quotes, set the price',0,2,1],
+  ['Phase 3','Buy tools and paper, test bags with 10 vendors',1,2,0],
+  ['Phase 4','Start production and sales',2,1,1],
+  ['Phase 5','Grow to 200 vendors, add custom branding',2,4,0],
+  ['Phase 6','Review price, costs and tax; decide on bowls and boxes',5,7,1]];
+$('scale').innerHTML=Array.from({length:12},(_,i)=>`<span>${i+1}</span>`).join('');
+$('tl').insertAdjacentHTML('beforeend',phases.map(([p,t,s,l,k])=>`<div class="ph"><div class="t"><b>${p} · ${l>1?`months ${s+1} to ${s+l}`:`month ${s+1}`}</b>${t}</div><div class="track"><div class="bar${k?' k':''}" style="left:${s/12*100}%;width:${l/12*100}%"></div></div></div>`).join(''));
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Green Pack Ghana</title>
-<meta name="claude:search" content="A website for Green Pack Ghana Ltd, a start-up that makes food-safe paper bags for small food vendors. It opens on an illustrated forest scene with kraft paper bags on a mossy stone and butterflies, then covers why vendors should switch from plastic, the products, a bag estimate calculator, the launch plan, common questions and the team, and ends with a QR code that opens the site. Other names: eco packaging landing page, paper bag company site.">
+<meta name="claude:search" content="A website for Green Pack Ghana Ltd, a start-up that makes food-safe paper bags for small food vendors. It opens on an illustrated forest scene with kraft paper bags on a mossy stone and butterflies, then covers why vendors should switch from plastic, the products and per-bag prices, a bag estimate calculator, the launch plan, common questions and the team, and ends with a QR code that opens the site. Other names: eco packaging landing page, paper bag company site.">
 <link rel="icon" type="image/svg+xml" href="brand/icon.svg">
 <link rel="apple-touch-icon" href="brand/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -99,9 +99,23 @@ nav .links a:hover{opacity:1;text-decoration:underline}
 .steps b{font-family:Poppins,sans-serif;font-weight:600}
 .calc{background:var(--card);border-radius:24px;padding:clamp(22px,3vw,36px);border:1px solid var(--line)}
 .calc label{display:block;font:600 15px Poppins,sans-serif;margin:16px 0 6px}
+.calc select{width:100%;font:16px "Nunito Sans",sans-serif;padding:12px 14px;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 .calc input{width:100%;font:16px "Nunito Sans",sans-serif;padding:12px 14px;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 .out{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
 .out div{background:var(--alt);border-radius:16px;padding:16px}
+.out .wide{grid-column:1/-1;background:var(--forest);color:#d5dccb}.out .wide b{color:var(--sun)}.out .wide span{color:#c9d3bf}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px;align-items:end}
+.tier{position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px}
+.tier svg{display:block;width:100%;height:140px;margin-bottom:8px}
+.tier.pick{border:2px solid var(--leaf)}
+.tier .tag{position:absolute;top:18px;right:18px;background:var(--leaf);color:light-dark(#fff,#0f1d14)}
+.price{font:600 clamp(40px,5vw,56px)/1 Poppins,sans-serif;color:var(--ink);margin:4px 0 12px}
+.price span{font:500 17px "Nunito Sans",sans-serif;color:var(--soft)}
+.tier p:last-child{color:var(--soft);font-size:16px;margin:0}
+.extras{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:20px 0 18px}
+.extras div{border:1px dashed var(--line);border-radius:20px;padding:20px 24px}
+.extras p{margin:0;color:var(--soft);font-size:16px}
+@media(max-width:860px){.tiers{grid-template-columns:1fr}.extras{grid-template-columns:1fr}}
 .out b{display:block;font:700 clamp(28px,3vw,38px)/1.1 Poppins,sans-serif;color:var(--leaf)}
 .out span{font-size:15px;color:var(--soft)}
 @media(max-width:860px){.two{grid-template-columns:1fr}}
@@ -155,7 +169,7 @@ footer .src{color:#a9b5a2}
     <svg width="48" height="48" viewBox="0 0 120 120" aria-hidden="true"><path d="M43 42C40 12 80 12 77 42" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/><path d="M27 40H93L98 103Q98.5 110 91.5 110H28.5Q21.5 110 22 103Z" fill="#c8995c"/><path d="M27 40H93L93.7 49H26.3Z" fill="#a97a42"/><circle cx="43" cy="45" r="3" fill="#ffffff"/><circle cx="77" cy="45" r="3" fill="#ffffff"/><path d="M58 101C38 90 40 64 76 58C75 80 71 93 58 101Z" fill="#2f6b3a"/><path d="M58 101Q63 82 73 63" fill="none" stroke="#f4efe3" stroke-width="2.6" stroke-linecap="round"/></svg>
     <span><b>Green Pack</b><small>Ghana Ltd</small></span>
   </a>
-  <div class="links"><a href="#why">Why paper</a><a href="#products">Products</a><a href="#vendors">For vendors</a><a href="#plan">Plan</a><a href="#faq">Questions</a></div>
+  <div class="links"><a href="#why">Why paper</a><a href="#products">Products</a><a href="#prices">Prices</a><a href="#vendors">For vendors</a><a href="#plan">Plan</a><a href="#faq">Questions</a></div>
 </nav>
 
 <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Kraft paper bags printed with Green Pack standing on a mossy stone in a sunlit forest, with orange butterflies">
@@ -311,6 +325,23 @@ footer .src{color:#a9b5a2}
 </div>
 </section>
 
+<section class="band" id="prices">
+<div class="in">
+  <h2>Prices</h2>
+  <p class="lede">Simple per-bag prices, sold in small bundles so a single stall can afford to switch.</p>
+  <div class="tiers">
+    <div class="tier"><svg viewBox="0 0 200 150" aria-hidden="true"><g transform="translate(38 55) scale(0.62)"><path d="M60 50h70l3 92H57z" fill="#d2a265"/><path d="M130 50l18-6 2 90-17 8z" fill="#a87a43"/><path d="M60 50l18-6h70l-18 6z" fill="#7c5a30"/><path d="M78 52c-3-38 40-38 36 0" fill="none" stroke="#b78b54" stroke-width="6" stroke-linecap="round"/></g></svg><h3>Small bag</h3><p class="price">₵0.50<span> a bag</span></p><p>Plain paper bag for snacks, koko and light take-away.</p></div>
+    <div class="tier pick"><svg viewBox="0 0 200 150" aria-hidden="true"><g transform="translate(18 26) scale(0.82)"><path d="M60 50h70l3 92H57z" fill="#d2a265"/><path d="M130 50l18-6 2 90-17 8z" fill="#a87a43"/><path d="M60 50l18-6h70l-18 6z" fill="#7c5a30"/><path d="M78 52c-3-38 40-38 36 0" fill="none" stroke="#b78b54" stroke-width="6" stroke-linecap="round"/></g></svg><span class="tag">Most vendors</span><h3>Standard bag</h3><p class="price">₵1.00<span> a bag</span></p><p>Food-safe carry bag for waakye, rice and everyday orders.</p></div>
+    <div class="tier"><svg viewBox="0 0 200 150" aria-hidden="true"><g transform="translate(0 0) scale(1)"><path d="M60 50h70l3 92H57z" fill="#d2a265"/><path d="M130 50l18-6 2 90-17 8z" fill="#a87a43"/><path d="M60 50l18-6h70l-18 6z" fill="#7c5a30"/><path d="M78 52c-3-38 40-38 36 0" fill="none" stroke="#b78b54" stroke-width="6" stroke-linecap="round"/></g></svg><h3>Large or lined bag</h3><p class="price">₵2.50<span> a bag</span></p><p>Bigger bag, or one with a grease-resistant lining for stew, oil and hot rice.</p></div>
+  </div>
+  <div class="extras">
+    <div><h3>Custom branding</h3><p>Your stall's name or logo printed on the bag. Price on request.</p></div>
+    <div><h3>Bulk and contract supply</h3><p>Discounts for regular buyers and long-term supply contracts. Price on request.</p></div>
+  </div>
+  <p class="src">Prices are from our business plan and will be confirmed once we have paper supplier quotes. For comparison, a polythene "rubber" bag costs a vendor about ₵0.05.</p>
+</div>
+</section>
+
 <section class="band serve" id="vendors">
 <div class="in two">
   <div>
@@ -330,11 +361,14 @@ footer .src{color:#a9b5a2}
     <input id="cust" name="cust" type="number" inputmode="numeric" min="0" max="5000" value="150">
     <label for="days">Days open a month</label>
     <input id="days" name="days" type="number" inputmode="numeric" min="0" max="31" value="26">
+    <label for="size">Bag size</label>
+    <select id="size" name="size"><option value="0.5">Small bag, ₵0.50</option><option value="1" selected>Standard bag, ₵1.00</option><option value="2.5">Large or lined bag, ₵2.50</option></select>
     <label for="per">Bags per customer</label>
     <input id="per" name="per" type="number" inputmode="decimal" min="0" max="10" step="0.5" value="1">
     <div class="out" aria-live="polite">
       <div><b id="m">3,900</b><span>paper bags a month</span></div>
       <div><b id="y">46,800</b><span>plastic bags kept out of the bin each year</span></div>
+      <div class="wide"><b id="c">₵3,900</b><span>bags cost a month, at the size chosen above</span></div>
     </div>
   </form>
 </div>
@@ -363,7 +397,7 @@ footer .src{color:#a9b5a2}
 <section class="band faq" id="faq">
 <div class="in">
   <h2>Straight answers</h2>
-  <details open><summary>How much will a bag cost?</summary><p>A rubber bag costs a vendor about ₵0.05, and paper will cost more. We will set our price once we have quotes from paper suppliers, and we'll keep it within reach with small bundles, bulk discounts and contract pricing.</p></details>
+  <details open><summary>How much will a bag cost?</summary><p>From ₵0.50 for a small bag, ₵1.00 for a standard bag and ₵2.50 for a large or lined bag. A rubber bag costs a vendor about ₵0.05, so paper costs more; we keep it within reach with small bundles, bulk discounts and contract pricing. Prices will be confirmed once we have paper supplier quotes.</p></details>
   <details><summary>Will it hold hot or oily food?</summary><p>Plain paper can weaken when wet, so hot rice and stew need a lined bag. That is why we offer a grease-resistant option, and why we are testing bags with 10 vendors on hot food, oily food and price before we start selling.</p></details>
   <details><summary>Is paper really the greener choice?</summary><p>Paper is biodegradable, but one comparison finds it uses about 17 times more water per bag than plastic. We will use recycled paper where we can.</p></details>
   <details><summary>Are polythene bags banned?</summary><p>Not yet. The ban from 1 January 2027 covers styrofoam takeaway packaging. The EPA describes it as the first phase of a wider plan on single-use plastics.</p></details>
@@ -440,7 +474,8 @@ set('front',fr);
 const $=id=>document.getElementById(id);
 const num=id=>Math.max(0,parseFloat($(id).value)||0);
 const fmt=n=>Math.round(n).toLocaleString('en-GB');
-const calc=()=>{const m=num('cust')*num('days')*num('per');$('m').textContent=fmt(m);$('y').textContent=fmt(m*12);};
+const money=n=>'₵'+n.toLocaleString('en-GB',{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2});
+const calc=()=>{const m=Math.round(num('cust')*num('days')*num('per'));$('m').textContent=fmt(m);$('y').textContent=fmt(m*12);$('c').textContent=money(m*num('size'));};
 $('calc').addEventListener('input',calc);
 $('calc').addEventListener('submit',e=>e.preventDefault());
 calc();

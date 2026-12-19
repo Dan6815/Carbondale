@@ -17,4 +17,6 @@ It is one static page, `index.html`, with no build step.
 
 Use the SVG files for print, since they stay sharp at any size. If the website address changes, the QR codes must be made again.
 
-Still to add before launch: the price per bag and contact details.
+Prices on the site (₵0.50, ₵1.00 and ₵2.50 a bag) are the business plan's test prices; confirm them once paper supplier quotes are in.
+
+Still to add before launch: contact details.

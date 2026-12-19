@@ -17,6 +17,12 @@ It is one static page, `index.html`, with no build step.
 
 Use the SVG files for print, since they stay sharp at any size. If the website address changes, the QR codes must be made again.
 
-Prices on the site (₵0.50, ₵1.00 and ₵2.50 a bag) are the business plan's test prices; confirm them once paper supplier quotes are in.
+## Prices and orders
+
+The Prices section shows three photographed sample bags (`img/`): flat kraft bag ₵5, kraft carry bag ₵10, white rope-handle bag ₵15.
+
+The order form emails each order to dorisowusuansaharthur@gmail.com through [FormSubmit](https://formsubmit.co), a free form-to-email service; no account or key is needed. To change the address, edit `ORDER_TO` in `index.html`.
+
+The first order sent from the live site makes FormSubmit email that inbox an activation link. Orders are only delivered after someone clicks it. Send a test order first, then check the inbox (and spam) for the FormSubmit email.
 
 Still to add before launch: contact details.
